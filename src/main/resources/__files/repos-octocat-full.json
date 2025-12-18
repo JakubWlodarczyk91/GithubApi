@@ -1,0 +1,9 @@
+[
+  {"name": "git-consortium", "fork": false, "owner": {"login": "octocat"}},
+  {"name": "hello-worId", "fork": false, "owner": {"login": "octocat"}},
+  {"name": "Hello-World", "fork": false, "owner": {"login": "octocat"}},
+  {"name": "octocat.github.io", "fork": false, "owner": {"login": "octocat"}},
+  {"name": "Spoon-Knife", "fork": false, "owner": {"login": "octocat"}},
+  {"name": "test-repo1", "fork": false, "owner": {"login": "octocat"}},
+  {"name": "some-forked-project", "fork": true, "owner": {"login": "octocat"}}
+]
